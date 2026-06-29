@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính sách Bảo mật - Jstep Go</title>
+    <style>
+        :root {
+            --primary-color: #197adb;
+            --primary-light: #e6f2ff;
+            --accent-success: #41a648;
+            --text-main: #2d3748;
+            --text-muted: #5a6a85;
+            --bg-page: #f4f7fa;
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-main);
+            background-color: var(--bg-page);
+            margin: 0;
+            padding: 40px 16px;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 50px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 25px;
+            margin-bottom: 35px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 32px;
+            margin: 0 0 12px 0;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .meta-date {
+            font-size: 14px;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 22px;
+            margin-top: 40px;
+            margin-bottom: 18px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        h3 {
+            color: var(--text-main);
+            font-size: 17px;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 12px;
+        }
+
+        h3::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 4px;
+            bottom: 4px;
+            width: 4px;
+            background-color: var(--accent-success);
+            border-radius: 2px;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 16px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-top: 0;
+            margin-bottom: 20px;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 15px;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: var(--primary-light);
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #f8fafc;
+        }
+
+        .info-box {
+            background-color: #f8fafc;
+            border-left: 4px solid var(--primary-color);
+            padding: 16px 20px;
+            margin: 20px 0;
+            border-radius: 0 6px 6px 0;
+            font-size: 15px;
+        }
+
+        .contact-section {
+            background-color: #f8fafc;
+            border: 1px solid var(--border-color);
+            padding: 24px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+
+        .contact-section p {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding-top: 25px;
+            border-top: 1px solid var(--border-color);
+            font-size: 13px;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 16px 8px; }
+            .container { padding: 25px 20px; }
+            h1 { font-size: 24px; }
+            h2 { font-size: 18px; }
+            th, td { padding: 8px 10px; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Chính sách Bảo mật Jstep Go</h1>
+        <div class="meta-date">Cập nhật lần cuối: Ngày 08 tháng 04 năm 2026</div>
+    </header>
+
+    <p><strong>CÔNG TY TNHH DỊCH VỤ VÀ CÔNG NGHỆ THÔNG TIN G.A.</strong> ("chúng tôi", "của chúng tôi") vận hành ứng dụng Jstep Go ("Dịch vụ"). Chính sách Bảo mật này giải thích cách chúng tôi thu thập, sử dụng, tiết lộ và bảo vệ thông tin cá nhân của bạn khi bạn sử dụng Dịch vụ của chúng tôi.</p>
+
+    <p>Chúng tôi cam kết bảo vệ quyền riêng tư của bạn và tuân thủ các luật bảo vệ dữ liệu hiện hành, bao gồm Luật Bảo vệ Dữ liệu Cá nhân của Việt Nam (Nghị định 13/2023/NĐ-CP về Bảo vệ dữ liệu cá nhân - PDPL), Quy định Bảo vệ Dữ liệu Chung của EU (GDPR) và Đạo luật Bảo mật Người tiêu dùng California (CCPA).</p>
+
+    <h2>1. Thông tin Chúng tôi Thu thập</h2>
+
+    <h3>1.1 Thông tin Bạn Cung cấp</h3>
+    <ol>
+        <li><strong>Thông tin Tài khoản</strong>
+            <ul>
+                <li>Địa chỉ email</li>
+                <li>Mật khẩu (đã được mã hóa băm)</li>
+                <li>Tên đăng nhập và tên hiển thị (không bắt buộc)</li>
+                <li>Thông tin hồ sơ (không bắt buộc)</li>
+            </ul>
+        </li>
+        <li><strong>Thông tin Đăng nhập qua Mạng xã hội</strong>
+            <ul>
+                <li><strong>Qua Google:</strong> Địa chỉ email, tên và ảnh hồ sơ</li>
+                <li>Chúng tôi chỉ truy cập thông tin hồ sơ được công khai từ Google. Chúng tôi không truy cập mật khẩu, các bài đăng trên mạng xã hội hoặc danh sách bạn bè của bạn.</li>
+            </ul>
+        </li>
+        <li><strong>Dữ liệu Đầu vào của Gia sư AI (AI Tutor)</strong> — ví dụ: AI Tutor / Học tập có hỗ trợ AI
+            <ul>
+                <li>Dữ liệu văn bản được nhập khi sử dụng Gemini AI</li>
+                <li>Dữ liệu giọng nói được gửi khi sử dụng Gemini AI (nếu có)</li>
+            </ul>
+        </li>
+        <li><strong>Yêu cầu Hỗ trợ</strong>
+            <ul>
+                <li>Nội dung các yêu cầu, thắc mắc của bạn</li>
+                <li>Thông tin liên hệ</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h3>1.2 Thông tin Thu thập Tự động</h3>
+    <ol>
+        <li><strong>Dữ liệu Sử dụng</strong>
+            <ul>
+                <li>Lịch sử tìm kiếm</li>
+                <li>Lịch sử duyệt web</li>
+                <li>Lịch sử học tập và dữ liệu tiến độ</li>
+                <li>Dữ liệu hoạt động trong ứng dụng</li>
+            </ul>
+        </li>
+        <li><strong>Thông tin Kỹ thuật</strong>
+            <ul>
+                <li>Địa chỉ IP</li>
+                <li>Loại và phiên bản trình duyệt</li>
+                <li>Thông tin thiết bị (Hệ điều hành, loại thiết bị, ID thiết bị)</li>
+                <li>Ngày và thời gian truy cập</li>
+                <li>Dữ liệu Cookie</li>
+            </ul>
+        </li>
+        <li><strong>Thông tin Nhật ký (Log)</strong>
+            <ul>
+                <li>Nhật ký máy chủ (Server logs)</li>
+                <li>Nhật ký lỗi (Error logs)</li>
+                <li>Nhật ký truy cập (Access logs)</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>2. Cách Chúng tôi Sử dụng Thông tin của Bạn</h2>
+    <p>Chúng tôi sử dụng thông tin thu thập được cho các mục đích sau:</p>
+    <ol>
+        <li><strong>Cung cấp và Vận hành Dịch vụ:</strong> Tạo và quản lý tài khoản, xác thực đăng nhập, cung cấp các tính năng của Dịch vụ (bao gồm cả Gemini AI nếu có), lưu trữ và hiển thị lịch sử học tập, đồng thời mang lại trải nghiệm học tập được cá nhân hóa.</li>
+        <li><strong>Cải tiến và Phát triển Dịch vụ:</strong> Phân tích xu hướng sử dụng, phát triển các tính năng mới, nâng cao trải nghiệm người dùng và khắc phục lỗi hệ thống.</li>
+        <li><strong>Giao tiếp:</strong> Phản hồi các yêu cầu hỗ trợ, gửi các thông báo quan trọng về dịch vụ và thông báo bảo trì.</li>
+        <li><strong>Tiếp thị (Chỉ khi bạn Đồng ý):</strong> Gửi thông tin về Dịch vụ, các tính năng mới và các chiến dịch ưu đãi. Bạn có thể từ chối nhận bất cứ lúc nào.</li>
+        <li><strong>Bảo mật và Ngăn ngừa Gian lận:</strong> Phát hiện và ngăn chặn các hành vi truy cập trái phép, điều tra các hành vi vi phạm điều khoản của chúng tôi và duy trì bảo mật hệ thống.</li>
+        <li><strong>Tuân thủ Pháp luật:</strong> Đáp ứng các nghĩa vụ pháp lý và bảo vệ các quyền lợi hợp pháp của chúng tôi.</li>
+    </ol>
+
+    <h2>3. Gia sư AI (AI Tutor) và Chia sẻ Dữ liệu với Google</h2>
+    <p>Tính năng Gia sư AI của chúng tôi được hỗ trợ bởi công nghệ của Google (Gemini API), do Google LLC cung cấp.</p>
+
+    <h3>3.1 Dữ liệu Gửi đến Google</h3>
+    <p>Khi bạn sử dụng Gia sư AI, dữ liệu văn bản và/hoặc giọng nói bạn nhập (nếu có) sẽ được gửi đến máy chủ của Google để tạo ra các phản hồi do AI xử lý.</p>
+
+    <h3>3.2 Cách Google Xử lý Dữ liệu của Bạn</h3>
+    <ul>
+        <li>Chúng tôi sử dụng Google Gemini API dưới dạng API doanh nghiệp có trả phí. Google không sử dụng dữ liệu được gửi qua API này để huấn luyện các mô hình AI của họ.</li>
+        <li>Dữ liệu của bạn được xử lý tạm thời để tạo phản hồi và được quản lý theo chính sách lưu trữ dữ liệu của Google.</li>
+        <li>Để biết thêm chi tiết, vui lòng tham khảo Chính sách Bảo mật của Google tại: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+    </ul>
+
+    <h3>3.3 Lưu ý Khi Sử dụng Gia sư AI</h3>
+    <ul>
+        <li>Không nhập các thông tin nhạy cảm như mật khẩu, số thẻ tín dụng hoặc số giấy tờ định danh cá nhân do chính phủ cấp.</li>
+        <li>Các phản hồi do AI tạo ra chỉ mang tính chất tham khảo; chúng tôi không đảm bảo tính chính xác tuyệt đối.</li>
+    </ul>
+
+    <h2>4. Tiết lộ Thông tin cho Bên Thứ ba</h2>
+    <p>Chúng tôi không bán thông tin cá nhân của bạn cho bên thứ ba.</p>
+    <p>Chúng tôi không chia sẻ thông tin cá nhân của bạn với bên thứ ba ngoại trừ các trường hợp sau:</p>
+    <ol>
+        <li>Khi pháp luật có yêu cầu;</li>
+        <li>Khi cần thiết để bảo vệ tính mạng, sức khỏe hoặc tài sản của cá nhân mà việc lấy ý kiến đồng ý gặp khó khăn;</li>
+        <li>Khi cần thiết vì lợi ích công cộng hoặc sự phát triển lành mạnh của trẻ em mà việc lấy ý kiến đồng ý gặp khó khăn;</li>
+        <li>Khi hợp tác với cơ quan chính phủ hoặc chính quyền địa phương để thực hiện các nhiệm vụ được pháp luật quy định, và việc lấy ý kiến đồng ý có thể gây cản trở cho việc thực hiện các nhiệm vụ đó.</li>
+    </ol>
+
+    <h2>5. Dịch vụ của Bên Thứ ba</h2>
+    <p>Chúng tôi sử dụng các dịch vụ của bên thứ ba sau đây trong quá trình vận hành Dịch vụ của mình:</p>
+    <ol>
+        <li><strong>Supabase (Cơ sở dữ liệu và Xác thực)</strong>
+            <ul>
+                <li>Nhà cung cấp: Supabase Inc.</li>
+                <li>Mục đích: Xác thực người dùng, lưu trữ và quản lý dữ liệu</li>
+                <li>Dữ liệu được lưu trữ: Thông tin tài khoản, lịch sử sử dụng</li>
+                <li>Vị trí dữ liệu: Hoa Kỳ (Hạ tầng AWS)</li>
+                <li>Bảo mật: Mã hóa dữ liệu khi lưu trữ và khi truyền tải, áp dụng Bảo mật cấp hàng (Row Level Security - RLS)</li>
+                <li>Chính sách Bảo mật: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">https://supabase.com/privacy</a></li>
+            </ul>
+        </li>
+        <li><strong>Google Gemini API (Gia sư AI)</strong>
+            <ul>
+                <li>Nhà cung cấp: Google LLC</li>
+                <li>Mục đích: Cung cấp tính năng Gia sư AI (AI Tutor)</li>
+                <li>Dữ liệu được gửi: Dữ liệu văn bản và giọng nói do người dùng nhập</li>
+                <li>Chính sách Bảo mật: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+            </ul>
+        </li>
+        <li><strong>Google Analytics (Phân tích Sử dụng)</strong>
+            <ul>
+                <li>Nhà cung cấp: Google LLC</li>
+                <li>Mục đích: Phân tích tình hình sử dụng Dịch vụ</li>
+                <li>Dữ liệu thu thập: Nhật ký truy cập, dữ liệu hành vi (đã được ẩn danh)</li>
+                <li>Chính sách Bảo mật: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+                <li>Từ chối tham gia (Opt-out): <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">https://tools.google.com/dlpage/gaoptout</a></li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>6. Cookie và Các Công nghệ Tương tự</h2>
+
+    <h3>6.1 Cách Chúng tôi Sử dụng Cookie</h3>
+    <p>Chúng tôi sử dụng cookie và các công nghệ tương tự cho các mục đích sau:</p>
+    <ol>
+        <li><strong>Cookie Thiết yếu:</strong> Bắt buộc phải có đối với các chức năng cơ bản của Dịch vụ, chẳng hạn như duy trì phiên đăng nhập và các tính năng bảo mật.</li>
+        <li><strong>Cookie Chức năng:</strong> Ghi nhớ các thiết lập và tùy chọn ưu tiên của bạn.</li>
+        <li><strong>Cookie Phân tích:</strong> Phân tích tình hình sử dụng Dịch vụ thông qua các công cụ như Google Analytics.</li>
+    </ol>
+
+    <h3>6.2 Quản lý Tùy chọn Cookie</h3>
+    <p>Bạn có thể tắt cookie thông qua cài đặt trình duyệt hoặc thiết bị của mình. Tuy nhiên, việc tắt cookie có thể khiến một số tính năng của Dịch vụ không hoạt động bình thường.</p>
+
+    <h2>7. Các Biện pháp Bảo mật</h2>
+    <p>Chúng tôi triển khai các biện pháp bảo mật sau để bảo vệ thông tin cá nhân của bạn:</p>
+    <ol>
+        <li><strong>Mã hóa khi Truyền tải:</strong> Tất cả các giao tiếp và truyền tải dữ liệu đều sử dụng mã hóa SSL/TLS.</li>
+        <li><strong>Mã hóa khi Lưu trữ:</strong> Mật khẩu được băm (hash) trước khi lưu trữ. Dữ liệu lưu trong cơ sở dữ liệu của chúng tôi đều được mã hóa.</li>
+        <li><strong>Kiểm soát Truy cập:</strong> Tính năng Bảo mật cấp hàng (RLS) của Supabase đảm bảo người dùng chỉ có thể truy cập dữ liệu của chính họ.</li>
+        <li><strong>Hạ tầng:</strong> Nền tảng cơ sở dữ liệu của chúng tôi, Supabase, vận hành trên hạ tầng bảo mật an toàn của AWS.</li>
+        <li><strong>Ngăn chặn Xâm nhập:</strong> Chúng tôi sử dụng tường lửa và hệ thống phát hiện xâm nhập.</li>
+        <li><strong>Biện pháp Tổ chức:</strong> Chúng tôi đã bổ nhiệm một nhân sự phụ trách bảo vệ dữ liệu và thiết lập các chính sách xử lý dữ liệu nội bộ nghiêm ngặt.</li>
+    </ol>
+
+    <h2>8. Lưu trữ Dữ liệu</h2>
+    <p>Chúng tôi chỉ lưu trữ thông tin cá nhân của bạn trong thời gian cần thiết để thực hiện các mục đích mà thông tin đó được thu thập.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Loại Dữ liệu</th>
+                <th>Thời gian Lưu trữ</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Thông tin tài khoản</strong></td>
+                <td>Cho đến khi xóa tài khoản, hoặc sau 1 năm không hoạt động</td>
+            </tr>
+            <tr>
+                <td><strong>Lịch sử sử dụng và dữ liệu học tập</strong></td>
+                <td>Lên đến 2 năm</td>
+            </tr>
+            <tr>
+                <td><strong>Dữ liệu trò chuyện với Gemini AI</strong></td>
+                <td>Lên đến 1 năm</td>
+            </tr>
+            <tr>
+                <td><strong>Yêu cầu hỗ trợ</strong></td>
+                <td>1 năm sau khi vấn đề được giải quyết xong</td>
+            </tr>
+            <tr>
+                <td><strong>Thông tin nhật ký (Log)</strong></td>
+                <td>Lên đến 6 tháng</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>Trong trường hợp pháp luật yêu cầu phải lưu trữ, chúng tôi sẽ lưu trữ thông tin đó trong thời hạn do luật định.</p>
+    <p class="info-box">Khi bạn thực hiện xóa tài khoản, tất cả thông tin cá nhân liên quan đến tài khoản của bạn sẽ được **xóa vĩnh viễn trong vòng 30 ngày**, ngoại trừ các trường hợp pháp luật yêu cầu phải giữ lại.</p>
+
+    <h2>9. Quyền của Bạn</h2>
+    <p>Bạn có các quyền sau đây đối với thông tin cá nhân của mình:</p>
+    <ol>
+        <li><strong>Quyền Truy cập:</strong> Yêu cầu tiếp cận và xem các dữ liệu cá nhân mà chúng tôi đang lưu giữ về bạn.</li>
+        <li><strong>Quyền Sửa đổi:</strong> Yêu cầu chỉnh sửa các dữ liệu cá nhân không chính xác.</li>
+        <li><strong>Quyền Tạm dừng Sử dụng:</strong> Yêu cầu chúng tôi ngừng xử lý hoặc ngừng sử dụng dữ liệu cá nhân của bạn.</li>
+        <li><strong>Quyền Xóa bỏ:</strong> Yêu cầu xóa dữ liệu cá nhân của bạn.</li>
+        <li><strong>Quyền Phản đối Chia sẻ cho Bên Thứ ba:</strong> Yêu cầu chúng tôi dừng chia sẻ dữ liệu cá nhân của bạn với các bên thứ ba.</li>
+    </ol>
+    <p>Để thực hiện bất kỳ quyền nào nêu trên, vui lòng liên hệ với chúng tôi qua thông tin được cung cấp ở cuối chính sách này. Chúng tôi sẽ phản hồi yêu cầu của bạn trong vòng 30 ngày.</p>
+
+    <h3>9.1 Xóa Tài khoản</h3>
+    <p>Bạn có thể chủ động xóa tài khoản của mình bất kỳ lúc nào thông qua màn hình cài đặt tài khoản ngay trong ứng dụng.</p>
+
+    <h2>10. Quyền của Cư dân Khu vực EEA và Vương quốc Anh (GDPR)</h2>
+    <p>Nếu bạn đang ở Khu vực Kinh tế Châu Âu (EEA) hoặc Vương quốc Anh, bạn sẽ có các quyền bổ sung sau đây theo Quy định Bảo vệ Dữ liệu Chung (GDPR) và UK GDPR:</p>
+    <ol>
+        <li><strong>Quyền Chuyển đổi Dữ liệu:</strong> Nhận dữ liệu cá nhân của bạn dưới một định dạng có cấu trúc, được sử dụng phổ biến và máy có thể đọc được.</li>
+        <li><strong>Quyền Hạn chế Xử lý:</strong> Yêu cầu hạn chế việc xử lý dữ liệu cá nhân của bạn trong một số điều kiện nhất định.</li>
+        <li><strong>Quyền Phản đối:</strong> Có quyền phản đối việc xử lý dữ liệu cá nhân của bạn dựa trên các lợi ích hợp pháp của chúng tôi.</li>
+        <li><strong>Quyền Từ chối Ra Quyết định Tự động:</strong> Từ chối các quyết định hoàn toàn dựa trên việc xử lý tự động có thể gây ra các ảnh hưởng pháp lý đến bạn.</li>
+    </ol>
+    <p>Chúng tôi đóng vai trò là Bên Kiểm soát Dữ liệu (Data Controller) theo quy định của GDPR. Cơ sở pháp lý để chúng tôi xử lý dữ liệu là: sự đồng ý của bạn, thực hiện hợp đồng, các lợi ích hợp pháp của chúng tôi, hoặc tuân thủ nghĩa vụ pháp lý.</p>
+    <p>Để thực hiện các quyền này hoặc gửi khiếu nại, vui lòng liên hệ với chúng tôi qua thông tin bên dưới. Bạn cũng có quyền gửi khiếu nại lên cơ quan quản lý bảo vệ dữ liệu tại địa phương mình.</p>
+
+    <h2>11. Quyền của Cư dân Bang California (CCPA)</h2>
+    <p>Nếu bạn là cư dân bang California, bạn có các quyền sau đây theo Đạo luật Bảo mật Người tiêu dùng California (CCPA):</p>
+    <ol>
+        <li><strong>Quyền được Biết:</strong> Yêu cầu cung cấp thông tin về các danh mục và các mẩu thông tin cá nhân cụ thể mà chúng tôi đã thu thập, sử dụng và chia sẻ.</li>
+        <li><strong>Quyền Xóa:</strong> Yêu cầu xóa thông tin cá nhân mà chúng tôi đã thu thập từ bạn.</li>
+        <li><strong>Quyền Từ chối (Opt-Out):</strong> Từ chối việc "bán" thông tin cá nhân của bạn cho bên thứ ba.</li>
+        <li><strong>Quyền Không bị Phân biệt Đối xử:</strong> Không bị đối xử phân biệt đối xử khi thực hiện các quyền bảo mật của mình.</li>
+    </ol>
+    <p>Chúng tôi không "bán" thông tin cá nhân của bạn theo định nghĩa của CCPA.</p>
+    <p>Để thực hiện các quyền CCPA của mình, vui lòng liên hệ với chúng tôi qua thông tin bên dưới. Bạn có thể gửi tối đa 2 yêu cầu trong vòng 12 tháng, và chúng tôi sẽ phản hồi trong vòng 45 ngày.</p>
+
+    <h2>12. Quyền Riêng tư của Trẻ em</h2>
+    <p>Dịch vụ không hướng tới đối tượng trẻ em dưới 13 tuổi và chúng tôi không chủ động thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi. Cá nhân dưới 13 tuổi bị cấm sử dụng Dịch vụ này.</p>
+    <p>Nếu bạn dưới 17 tuổi, chúng tôi khuyên bạn nên có sự đồng ý của cha mẹ hoặc người giám hộ trước khi sử dụng Dịch vụ.</p>
+    <p>Nếu chúng tôi phát hiện mình đã vô tình thu thập thông tin cá nhân của trẻ em dưới 13 tuổi, chúng tôi sẽ tiến hành xóa thông tin đó ngay lập tức. Nếu bạn tin rằng chúng tôi có thể đã thu thập thông tin của trẻ dưới 13 tuổi, vui lòng liên hệ qua thông tin bên dưới.</p>
+
+    <h2>13. Không Theo dõi (Do Not Track)</h2>
+    <p>Một số trình duyệt cung cấp tính năng "Không Theo dõi" (DNT). Do hiện tại chưa có một tiêu chuẩn công nghiệp chung thống nhất cho tín hiệu DNT, Dịch vụ của chúng tôi hiện chưa phản hồi lại các tín hiệu DNT này.</p>
+
+    <h2>14. Chuyển dữ liệu Quốc tế</h2>
+    <p>Một số dịch vụ của bên thứ ba mà chúng tôi sử dụng (như Supabase và Google) có máy chủ đặt ngoài lãnh thổ Việt Nam. Thông tin cá nhân của bạn có thể được chuyển đến và xử lý ở các quốc gia khác, bao gồm cả Việt Nam.</p>
+    <p>Chúng tôi áp dụng các biện pháp bảo vệ phù hợp, bao gồm cả các cam kết bảo vệ mang tính hợp đồng, để đảm bảo thông tin cá nhân của bạn được bảo vệ an toàn tuân theo Chính sách Bảo mật này và các quy định pháp luật hiện hành.</p>
+
+    <h2>15. Thay đổi đối với Chính sách Bảo mật này</h2>
+    <ol>
+        <li>Chúng tôi có thể cập nhật Chính sách Bảo mật này theo thời gian để phản ánh các thay đổi của pháp luật hoặc của Dịch vụ.</li>
+        <li>Khi có thay đổi, chúng tôi sẽ đăng tải bản Chính sách Bảo mật cập nhật lên hệ thống kèm theo ngày hiệu lực mới.</li>
+        <li>Đối với các thay đổi quan trọng, chúng tôi sẽ thông báo trước thông qua thông báo trong ứng dụng (in-app) hoặc qua email.</li>
+        <li>Chính sách Bảo mật sửa đổi sẽ chính thức có hiệu lực kể từ ngày hiệu lực được ghi nhận trên văn bản.</li>
+    </ol>
+
+    <h2>16. Liên hệ với Chúng tôi</h2>
+    <p>Nếu bạn có bất kỳ câu hỏi nào về Chính sách Bảo mật này, hoặc muốn thực hiện các quyền liên quan đến thông tin cá nhân của mình, vui lòng liên hệ với chúng tôi tại:</p>
+
+    <div class="contact-section">
+        <p><strong>Bộ phận Tiếp nhận Yêu cầu Bảo mật</strong></p>
+        <p><strong>Dịch vụ:</strong> Jstep Go</p>
+        <p><strong>Đơn vị vận hành:</strong>CÔNG TY TNHH DỊCH VỤ VÀ CÔNG NGHỆ THÔNG TIN G.A.</p>
+        <p><strong>Người đại diện:</strong> KATSUMOTO KENJI</p>
+        <p><strong>Địa chỉ:</strong>Tầng 7, tòa nhà Star Building, số 33 ter - 33 bis Mạc Đĩnh Chi, phường Sài Gòn, TP. Hồ Chí Minh, Việt Nam</p>
+        <p><strong>Email:</strong> <a href="mailto:info@sotochika.com">info@sotochika.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 CÔNG TY TNHH DỊCH VỤ VÀ CÔNG NGHỆ THÔNG TIN G.A. Bảo lưu mọi quyền.
+    </footer>
+</div>
+
+</body>
+</html>
